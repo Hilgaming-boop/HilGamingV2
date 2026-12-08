@@ -1,5 +1,32 @@
 [
     {
+    "title": "DLS 25 Offline Update – New Players, TOTY, Legends & Player Creation",
+    "tag": "DLS 25 UPDATE",
+    "description": "Download the DLS 25 Offline Update featuring new players, TOTY stars, classic legends, player creation options, and offline Android gameplay.",
+    "features": [
+      "New Players & TOTY Squads",
+      "Classic Legends Included",
+      "Player Creation Feature",
+      "Full Offline Gameplay"
+    ],
+    "images": [
+      "https://i.postimg.cc/DymGdx0C/1796703353048.jpg",
+      "https://i.postimg.cc/J4gkTjHP/Screenshot-2026-12-08-06-07-21-552-com-miui-mediaviewer.jpg",
+      "https://i.postimg.cc/QxPT6cWG/Screenshot-2026-12-08-06-07-38-095-com-miui-mediaviewer.jpg",
+      "https://i.postimg.cc/3J6vL206/Screenshot-2026-12-08-06-08-12-691-com-miui-mediaviewer.jpg",
+      "https://i.postimg.cc/yY5Zf03t/Screenshot-2026-12-08-06-08-36-625-com-miui-mediaviewer.jpg"
+    ],
+    "video": "https://youtu.be/BaRu5rvlWdo",
+    "instructions": "1. Download the mod package from the link below.\n2. Extract any archived files using a file manager (such as ZArchiver) and place required data/OBB folders in their proper Android directories if included.\n3. Install the APK on your Android device (enable installation from unknown sources if prompted).\n4. Launch the game and enjoy the new players, TOTY, legends, and player creation offline!",
+    "downloads": [
+      { 
+        "label": "📥 DOWNLOAD DLS 25 UPDATE (ModsFire)", 
+        "url": "https://modsfire.com/download/21B1Qwt6sa4qtjc/d0c04" 
+      }
+    ]
+  }
+,
+    {
     "title": "PES 2018 Mobile Offline – Lemure FUT Mega Patch V1 APK for Android",
     "tag": "PES 2018 FUT",
     "description": "Download PES 2018 Mobile Offline featuring the Lemure FUT Mega Patch V1 Ultimate Edition, updated squads, custom FUT-inspired visuals, and full offline gameplay on Android.",
