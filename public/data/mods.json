@@ -1,5 +1,40 @@
 [ 
     {
+    "title": "PES 21 Mobile Offline Updated – New Camera, Audio Settings & Master League",
+    "tag": "PES 21 UPDATED",
+    "description": "Download the updated PES 21 Mobile Offline patch featuring new camera angles, customizable audio settings, Master League mode, and optional commentary support for Android.",
+    "features": [
+      "New Camera Angles",
+      "Customizable Audio Settings",
+      "Master League Mode",
+      "Optional Commentary Pack"
+    ],
+    "images": [
+      "https://i.postimg.cc/c19CbRKK/1796933602857.jpg",
+      "https://i.postimg.cc/02zjRzmr/Screenshot-2026-12-10-21-44-33-132-com-miui-mediaviewer.jpg",
+      "https://i.postimg.cc/CLR5TRDq/Screenshot-2026-12-10-21-44-51-502-com-miui-mediaviewer.jpg",
+      "https://i.postimg.cc/bNZrcZbk/Screenshot-2026-12-10-21-45-12-819-com-miui-mediaviewer.jpg",
+      "https://i.postimg.cc/7Y5h857L/Screenshot-2026-12-10-21-45-44-935-com-miui-mediaviewer.jpg"
+    ],
+    "video": "https://youtu.be/qWFI4Babnss",
+    "instructions": "1. Download the APK, OBB archive, and optional Commentary archive from the links below.\n2. Extract the OBB archive using a file manager (such as ZArchiver) and move the 'jp.Lordzgaming.pesam' folder to Android/obb/.\n3. Install the APK file on your Android device (enable installation from unknown sources if prompted).\n4. (Optional) Extract the Commentary archive and move its files to the appropriate game directory.\n5. Launch the game and enjoy Master League with the new camera and audio settings!",
+    "downloads": [
+      { 
+        "label": "📱 DOWNLOAD APK FILE (PES 2021 Lordz V2)", 
+        "url": "https://www.mediafire.com/file/p19tq415vufhez6/PES+2021LordzV2.apk/file" 
+      },
+      { 
+        "label": "📁 DOWNLOAD OBB FILE (jp.Lordzgaming.pesam)", 
+        "url": "https://www.mediafire.com/file/gmhiprx33y4gj1l/jp.Lordzgaming.pesam.zip/file" 
+      },
+      { 
+        "label": "🎙️ OPTIONAL: COMMENTARY PACK (MediaFire)", 
+        "url": "https://www.mediafire.com/file/zma1h2w4p2izsrc/COMENTARY.zip/file" 
+      }
+    ]
+  }
+,
+    {
     "title": "DLS 25 Offline Update – New Players, TOTY, Legends & Player Creation",
     "tag": "DLS 25 UPDATE",
     "description": "Download the DLS 25 Offline Update featuring new players, TOTY stars, classic legends, player creation options, and offline Android gameplay.",
