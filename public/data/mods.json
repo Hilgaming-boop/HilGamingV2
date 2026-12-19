@@ -1,4 +1,31 @@
 [ 
+     {
+    "title": "DLS 2027 Mobile Offline – Mod Menu, Create Your Player & Sign Legends",
+    "tag": "DLS 27 MOD MENU",
+    "description": "Download DLS 2027 Mobile Offline featuring an integrated mod menu, create-your-player tools, legend signings, and offline Android gameplay.",
+    "features": [
+      "Integrated Mod Menu",
+      "Create Your Player Feature",
+      "Sign Classic Legends",
+      "Full Offline Gameplay"
+    ],
+    "images": [
+      "https://i.postimg.cc/631dwnXF/1797655081944.jpg",
+      "https://i.postimg.cc/L5cLgShT/Screenshot-2026-12-19-06-13-07-488-com-miui-mediaviewer.jpg",
+      "https://i.postimg.cc/fyGmSsk0/Screenshot-2026-12-19-06-13-54-019-com-miui-mediaviewer.jpg",
+      "https://i.postimg.cc/MHCVfwXf/Screenshot-2026-12-19-06-14-49-329-com-miui-mediaviewer.jpg",
+      "https://i.postimg.cc/906Zw2z7/Screenshot-2026-12-19-06-15-27-924-com-miui-mediaviewer.jpg"
+    ],
+    "video": "",
+    "instructions": "1. Download the mod package from the link below.\n2. Extract any archived files using a file manager (such as ZArchiver) and move required OBB/data folders if included.\n3. Install the APK on your Android device (enable installation from unknown sources if prompted).\n4. Launch the game and access the mod menu to create your player and sign legends offline!",
+    "downloads": [
+      { 
+        "label": "📥 DOWNLOAD DLS 27 MOD MENU (ModsFire)", 
+        "url": "https://modsfire.com/bYqepOG6r4t4tUJ" 
+      }
+    ]
+  }
+,
     {
     "title": "PES 21 Mobile Offline Updated – New Camera, Audio Settings & Master League",
     "tag": "PES 21 UPDATED",
